@@ -1,0 +1,22 @@
+# Ignorar entornos virtuales en cualquier subdirectorio
+**/venv/
+**/env/
+**/.venv/
+
+# Variables de entorno y archivos sensibles
+.env
+
+# Python cache y compilados
+__pycache__/
+*.py[cod]
+
+# Distribuciones y metadatos
+*.egg-info/
+dist/
+build/
+
+# Sistema
+.DS_Store
+
+# Bases de datos locales
+*.sqlite3
